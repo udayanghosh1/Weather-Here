@@ -1,7 +1,7 @@
 .App {
   text-align: center;
   height: 100vh;
-  background-image: url("C:\Users\Udayan Ghosh\Downloads\pexels-jplenio-1118873.jpg");
+  background-image:  url("../public/images/pexels-jplenio-1118873.jpg");
   background-size: cover;
   background-position: center;
 }
